@@ -1,0 +1,48 @@
+2026-05-22 15:52:03 [main] ERROR BaseClass - Error message
+2026-05-22 15:52:03 [main] FATAL BaseClass - Fatal message
+2026-05-22 15:52:35 [main] ERROR ActionDriver - Element is not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'ant-typography') and contains(text(),'Invalid')] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/md/z6lpzq755x7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55970}, goog:processID: 69277, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55970/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7fcf1007dcd94f1ec73f15bd2fd85f38
+2026-05-22 15:52:45 [main] ERROR ActionDriver - Unable to compare Texts: Unable to find element with locator By.xpath: //div[contains(@class,'ant-typography') and contains(text(),'Invalid')]
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.9'
+Driver info: driver.version: ActionDriver
+2026-05-22 15:52:49 [main] ERROR BaseClass - Error message
+2026-05-22 15:52:49 [main] FATAL BaseClass - Fatal message
+2026-05-22 15:53:21 [main] ERROR ActionDriver - Unable to locate element: Expected condition failed: waiting for element to be clickable: By.xpath: //span[text()='Sign Out'] (tried for 30 second(s) with 500 milliseconds interval)
+2026-05-22 15:53:21 [main] ERROR ActionDriver - Unable to click element
+2026-06-21 11:11:38 [main] ERROR BaseClass - Error message
+2026-06-21 11:11:38 [main] FATAL BaseClass - Fatal message
+2026-06-21 11:12:08 [main] ERROR ActionDriver - Element is not visible: Expected condition failed: waiting for visibility of element located by By.xpath: //div[contains(@class,'ant-typography') and contains(text(),'Invalid')] (tried for 30 second(s) with 500 milliseconds interval)
+2026-06-21 11:12:08 [main] ERROR ActionDriver - Unable to compare Texts: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=149.0.7827.156)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [caba84d125eb201e8299cabf96b31a0e, findElement {value=//div[contains(@class,'ant-typography') and contains(text(),'Invalid')], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.156, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: /var/folders/md/z6lpzq755x7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50617}, goog:processID: 72224, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50617/devtoo..., se:cdpVersion: 149.0.7827.156, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: caba84d125eb201e8299cabf96b31a0e
+2026-06-21 11:12:13 [main] ERROR BaseClass - Error message
+2026-06-21 11:12:13 [main] FATAL BaseClass - Fatal message
+2026-06-21 11:12:15 [main] ERROR ActionDriver - Unable to click element
+2026-06-21 11:12:25 [main] ERROR ActionDriver - Unable to Describe the Elementno such element: Unable to locate element: {"method":"xpath","selector":"//span[text()='Sign Out']"}
+  (Session info: chrome=149.0.7827.156)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [db991711a10ff81b56423d6a2f3f83f2, findElement {value=//span[text()='Sign Out'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.156, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: /var/folders/md/z6lpzq755x7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50814}, goog:processID: 72319, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50814/devtoo..., se:cdpVersion: 149.0.7827.156, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: db991711a10ff81b56423d6a2f3f83f2
+2026-06-21 11:12:56 [main] ERROR ActionDriver - Unable to locate element: Expected condition failed: waiting for element to be clickable: By.xpath: //span[text()='Sign Out'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.27.0', revision: 'd6e718d134'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.3.1', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.156, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: /var/folders/md/z6lpzq755x7...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50814}, goog:processID: 72319, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:50814/devtoo..., se:cdpVersion: 149.0.7827.156, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: db991711a10ff81b56423d6a2f3f83f2
+2026-06-21 11:13:06 [main] ERROR ActionDriver - Unable to click element

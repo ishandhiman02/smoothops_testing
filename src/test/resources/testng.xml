@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name= "SmoothOpsSuite">
+	<test name= "SmoothOpsTest">
+		<classes>
+			<class name= "com.smoothops.test.DummyClassSmps"></class>
+			<class name= "com.smoothops.test.DummyClassSmps2"></class>
+			<class name= "com.smoothops.test.LoginPageTest"></class>
+			<class name= "com.smoothops.test.HomePageTest"></class>
+		</classes>
+	</test>
+</suite> 
